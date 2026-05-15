@@ -1,0 +1,40 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Compile CarWash",
+            "type": "shell",
+            "command": "&",
+            "args": [
+                "'C:\\Program Files\\Eclipse Adoptium\\jdk-17.0.12.7-hotspot\\bin\\javac.exe'",
+                "-encoding",
+                "UTF-8",
+                "--module-path",
+                "\"C:\\Users\\CompuMarts\\Downloads\\openjfx-17.0.19_windows-x64_bin-sdk\\javafx-sdk-17.0.19\\lib\"",
+                "--add-modules",
+                "javafx.controls,javafx.fxml",
+                "-d",
+                ".",
+                "src/carwashsystem/CarWashGUI.java"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": {
+                "owner": "java",
+                "fileLocation": [
+                    "relative",
+                    "${workspaceFolder}"
+                ],
+                "pattern": {
+                    "regexp": "^(.*):(\\d+): (error|warning): (.*)$",
+                    "file": 1,
+                    "location": 2,
+                    "severity": 3,
+                    "message": 4
+                }
+            }
+        }
+    ]
+}
